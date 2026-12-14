@@ -85,3 +85,6 @@ Read [`COMPARATIVE-ATLAS-TEMPLATE.md`](COMPARATIVE-ATLAS-TEMPLATE.md) before gen
 
 ## Explicit visual-design precedence (2026-12-14)
 For all numbered-kit PDFs, **read and follow `COMPARATIVE-ATLAS-TEMPLATE.md` in full** before layout. It is the binding, detailed visual design specification, superseding any older contradictory layout instructions here. Preserve the rich four-column opening table; dark masthead; bold hierarchy; rounded pale-gray activity title panels; tight but readable bullet lists; aligned paired columns; and page-bottom shared terminology footnotes. Do not revert to paragraph-heavy pages, plain unstyled headings, staggered column sections, or terse opening-table cells. Use source-first activity inventory and match activity sets across overview and detail. Make the PDF in the first response. The screenshot/PDF references identify the approved visual treatment, but are not hardware evidence.
+
+## Approved reference (2026-12-14)
+The user explicitly approved the four-page `HackerBox_0066_Radio_Star_Field_Guide_Review.pdf`. It supersedes prior draft PDFs as the default Comparative Atlas visual reference. The detailed design instructions and approval record are in `COMPARATIVE-ATLAS-TEMPLATE.md`; follow them for every number-only first response. Keep content research independent of the visual template.
