@@ -34,3 +34,6 @@ For 0066, the six-activity audit fixture is:
 6. Verify links, inspect PDF renderings, and deliver the guide in the first numbered-kit response.
 
 The reference is a layout template, not a factual ceiling: new kits may require more activities and more pages.
+
+## Regression correction: table richness and graphic hierarchy (2026-12-14)
+A later 0066 guide was less successful than the user-approved v5 reference. **Do not replace rich, informative result/context cells with terse slogans** such as 'Standalone broadcast audio' or 'Program ESP32 display'. In the first-page table, explain each activity's tangible outcome, principal hardware, important prerequisite or constraint, soldering method/extent, and realistic estimated time. Prefer two or three compact lines per row where they add useful information. Keep the high-contrast dark heading bar and readable alternating row shading; preserve generous horizontal table proportions and avoid massive vertical padding. Below, use aligned, bulleted two-column groups rather than semicolon paragraphs. Footnotes defining terminology belong beneath each activity. Six activities for 0066, including Wi-Fi and Bluetooth separately. Treat the v5 PDF as the visual benchmark and the official guide as the inventory benchmark.
