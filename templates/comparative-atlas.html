@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>HackerBox Comparative Atlas layout reference</title>
+<style>
+@page { size: letter portrait; margin: 0; }
+* { box-sizing: border-box; }
+body { margin:0; color:#192e34; background:white; font-family:Arial,Helvetica,sans-serif; }
+.page { position:relative; width:8.5in; height:11in; break-after:page; overflow:hidden; }
+.masthead { height:.58in; background:#172c31; color:#fff; display:flex; align-items:center; padding:0 .46in; font-size:11pt; font-weight:700; letter-spacing:.3px; }
+.inner { padding:.22in .46in .4in; }
+.sectionhead { display:flex; align-items:baseline; justify-content:space-between; border-bottom:1px solid #c7d0d1; padding-bottom:6px; margin-bottom:16px; }
+.sectionhead h1 { margin:0; font-size:16pt; letter-spacing:.1px; }
+.status {font-size:8pt; font-weight:bold; color:#536b71;}
+.pair { display:grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: .13in; }
+.activity { min-width:0; }
+.activity-title {background:#edf2f3; border-radius:7px; padding:11px 12px 10px; margin-bottom:12px; min-height:58px;}
+.activity-title strong {display:block; font-size:13pt; line-height:1.13;}
+.activity-title small {display:block; margin-top:7px; font-size:9pt; color:#536b71;}
+section {margin:0 0 11px; break-inside:avoid;}
+section h2 {font-size:9pt; margin:0 0 5px; letter-spacing:.2px; color:#17566a; font-weight:700;}
+ul,ol { margin:0; padding-left:17px; font-size:9pt; line-height:1.25; }
+li {margin:0 0 4px; padding-left:1px;}
+li::marker {color:#1c6478;}
+.terms {position:absolute; left:.46in; right:.46in; bottom:.40in; border-top:1px solid #8e9da0; padding-top:8px; }
+.terms h2 {margin:0 0 6px; font-size:8.5pt; letter-spacing:.2px;}
+.termgrid {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:3px 12px; }
+.term {font-size:7.4pt; line-height:1.22; padding-left:8px; text-indent:-8px;}
+.term::before {content:"• "; font-weight:bold;}
+.term b {font-weight:700;}
+.footer {position:absolute; bottom:.13in; left:.46in; right:.46in; display:flex; justify-content:space-between; font-size:7pt; color:#5e7073;}
+table {border-collapse:collapse; width:100%; table-layout:fixed; font-size:9pt; line-height:1.2;}
+thead th {background:#172c31; color:white; text-align:left; padding:8px 7px; font-size:8pt;}
+tbody td {vertical-align:top; padding:7px 7px; border-bottom:1px solid #d6dedf;}
+tbody tr:nth-child(even) {background:#edf1f2;}
+.overview-pairs {display:grid; grid-template-columns:1fr 1fr; gap:12px 18px; margin-top:18px;}
+.overview-pairs section {border-top:1px solid #b8c3c5; padding-top:7px;}
+@media screen {body{background:#ddd}.page{background:white; margin:20px auto; box-shadow:0 2px 12px #aaa}}
+</style></head><body>
+<!-- REUSABLE LAYOUT CONTRACT: Duplicate .page and .activity as needed. Replace illustrative entries with independently verified kit data. -->
+<article class="page">
+<header class="masthead">HACKERBOX 0066 / RADIO STAR</header>
+<div class="inner"><div class="sectionhead"><h1>ACTIVITY COMPARISON</h1><span class="status">RESEARCH / UNBUILT</span></div>
+<table><colgroup><col style="width:20%"><col style="width:44%"><col style="width:25%"><col style="width:11%"></colgroup>
+<thead><tr><th>ACTIVITY</th><th>RESULT / CONTEXT</th><th>SOLDERING</th><th>TIME</th></tr></thead>
+<tbody>
+<tr><td>01 FM receiver</td><td>Assemble a broadcast receiver with a digital tuner and speaker; verify station tuning and audible reception.</td><td>Likely required; verify component type and joint count.</td><td>45–120 min</td></tr>
+<tr><td>02 Heltec + OLED</td><td>Program the shared LoRa32 board and display test graphics; establishes the programming setup for later experiments.</td><td>None for initial programming.</td><td>45–90 min</td></tr>
+<tr><td>03 Wi-Fi</td><td>Scan nearby wireless networks using the shared board; inspect names and signal levels.</td><td>None.</td><td>30–90 min</td></tr>
+<tr><td>04 Bluetooth</td><td>Test device discovery with a chip-compatible example; available modes depend on board revision.</td><td>None.</td><td>30–90 min</td></tr>
+<tr><td>05 LoRa packets</td><td>Send radio data using the supplied antenna; a second compatible radio is needed to verify reception.</td><td>None.</td><td>45–120 min</td></tr>
+<tr><td>06 915 MHz antenna</td><td>Build a ground-plane antenna; compare reception with the supplied dipole after checking electrical isolation.</td><td>Possibly required; verify connector construction.</td><td>30–75 min</td></tr>
+</tbody></table>
+<div class="overview-pairs">
+<section><h2>IN THE BOX</h2><ul><li>FM receiver kit and speaker</li><li>Heltec LoRa32 and antenna</li><li>Ground-plane antenna kit</li></ul></section>
+<section><h2>NON-PROJECT GOODIES</h2><ul><li>Collectible card</li><li>Two stickers</li><li>Laser-cut phone stand</li></ul></section>
+<section><h2>STARTING ORDER</h2><ul><li>Program the Heltec display first</li><li>Test Wi-Fi and Bluetooth separately</li><li>Use a second radio for packet reception</li></ul></section>
+<section><h2>PRIMARY SOURCES</h2><ul><li>HackerBoxes kit listing</li><li>Official Instructables guide</li><li>Manufacturer board documentation</li></ul></section>
+</div></div>
+<div class="footer"><span>HACKERBOX 0066 / RADIO STAR</span><span>1</span></div></article>
+<article class="page"><header class="masthead">HACKERBOX 0066 / RADIO STAR</header>
+<div class="inner"><div class="sectionhead"><h1>ACTIVITY REFERENCE</h1><span class="status">RESEARCH / UNBUILT</span></div>
+<div class="pair">
+<div class="activity"><div class="activity-title"><strong>01 FM RECEIVER</strong><small>45–120 min · Solder likely</small></div>
+<section><h2>RESULT</h2><ul><li>Receive broadcast radio through a speaker.</li></ul></section>
+<section><h2>KIT PARTS</h2><ul><li>Receiver kit</li><li>Speaker</li></ul></section>
+<section><h2>BRING</h2><ul><li>Soldering iron and solder</li><li>Cutters</li><li>Correct power supply (verify marking)</li></ul></section>
+<section><h2>MAC / SOFTWARE</h2><ul><li>None required for normal reception.</li></ul></section>
+<section><h2>SOLDERING</h2><ul><li>Likely through-hole connections</li><li>Joint count unverified</li></ul></section>
+<section><h2>START</h2><ol><li>Identify component markings.</li><li>Follow official assembly sequence.</li><li>Inspect joints and polarity.</li><li>Connect speaker and verified power.</li></ol></section>
+<section><h2>SUCCESS</h2><ul><li>Local station audible; tuning responds.</li></ul></section>
+<section><h2>IF IT FAILS</h2><ul><li>Check power and speaker wiring.</li><li>Inspect solder bridges.</li></ul></section>
+<section><h2>TRY NEXT</h2><ul><li>Compare antenna placement.</li></ul></section></div>
+<div class="activity"><div class="activity-title"><strong>02 HELTEC + OLED</strong><small>45–90 min · No initial soldering</small></div>
+<section><h2>RESULT</h2><ul><li>Upload a program and show output on the display.</li></ul></section>
+<section><h2>KIT PARTS</h2><ul><li>Heltec LoRa32 board</li><li>Integrated display</li></ul></section>
+<section><h2>BRING</h2><ul><li>Mac</li><li>Data-capable USB cable</li></ul></section>
+<section><h2>MAC / SOFTWARE</h2><ul><li>Arduino programming environment</li><li>Matching Heltec board package</li><li>Possible serial driver</li></ul></section>
+<section><h2>SOLDERING</h2><ul><li>None for built-in board and display</li><li>Optional headers require soldering</li></ul></section>
+<section><h2>START</h2><ol><li>Identify exact board revision.</li><li>Connect USB and choose port.</li><li>Install matching board support.</li><li>Upload display example.</li></ol></section>
+<section><h2>SUCCESS</h2><ul><li>Screen shows test text or graphics.</li></ul></section>
+<section><h2>IF IT FAILS</h2><ul><li>Check cable, driver, port, and board selection.</li></ul></section>
+<section><h2>TRY NEXT</h2><ul><li>Show radio status on screen.</li></ul></section></div></div></div>
+<aside class="terms"><h2>TERMS ON THIS PAGE</h2><div class="termgrid">
+<div class="term"><b>FM</b> — frequency modulation; broadcasts audio by varying radio frequency.</div>
+<div class="term"><b>TEA5767</b> — integrated circuit for tuning FM stations.</div>
+<div class="term"><b>Heltec</b> — electronics manufacturer.</div>
+<div class="term"><b>LoRa32</b> — Heltec board family combining controller and long-range radio.</div>
+<div class="term"><b>OLED</b> — self-lit pixel display.</div>
+<div class="term"><b>USB</b> — universal serial bus; carries power and data.</div>
+<div class="term"><b>Through-hole</b> — component leads pass through board holes.</div>
+<div class="term"><b>Arduino</b> — electronics programming ecosystem.</div>
+<div class="term"><b>Serial driver</b> — software enabling computer-board communication.</div>
+</div></aside><div class="footer"><span>HACKERBOX 0066 / RADIO STAR</span><span>2</span></div></article>
+</body></html>
