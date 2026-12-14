@@ -1,39 +1,41 @@
-# Comparative Atlas: approved reference and activity coverage
+# Comparative Atlas | binding design specification
 
-**Visual reference:** `HackerBox_0066_Comparative_Atlas_v5.pdf` (14 December 2026). Treat this as the approved *design reference*, not an authoritative inventory of experiments. When available, compare the rendered reference visually, not merely its extracted text. Never use a reference PDF as the source of truth for activity count.
+This is the canonical **visual and information architecture** for numbered HackerBox field guides. The user-approved reference is the activity page shown in the 2026-12-14 conversation, `IMG_0297.jpeg`, from `HackerBox_0066_Radio_Star_Field_Guide 3.pdf`. Earlier Comparative Atlas v5 is the stronger **opening-page table** reference. Combine their strongest elements, rather than blindly copying any one generated PDF. These images and PDFs are references, **not** proof of hardware facts.
 
-## Visual grammar
-- Portrait US Letter, grayscale print-first.
-- Page 1: substantial four-column table **Activity | Result / context | Soldering | Time** with solid dark header bar, alternating light row fills, sufficiently descriptive outcomes and prerequisites.
-- Under the table: two aligned columns of short bulleted sections, paired across the same horizontal bands with thin separators. Include hardware, non-build goodies, recommended starting order, and sources / uncertainties.
-- Activity pages: two equal half-page-width columns. Every activity, including the final odd-numbered one, retains half-width format; leave the neighboring column for genuinely useful adjacent material, not stretched activity prose.
-- Within each activity: outcome, time, soldering, included parts, additional parts, software/Mac, DO, CHECK, IF IT FAILS, EXPLORE, sources. Use concise lists and meaningful rules, not paragraph walls.
-- Definitions of unfamiliar product names, terminology and abbreviations go in a compact footnote group directly beneath the corresponding activity. Do not interrupt main instructions with explanations.
-- Never use semicolons to compress inventories that deserve bullets. No full-page-width prose lines. Tables may span the width.
-- Render and visually inspect every page for alignment, density, clipping, print contrast, hierarchy and useful whitespace. Correct defects and repeat before delivery.
+## Design intent and non-negotiable appearance
+- Product designer + outstanding educator + domain expert, not generic technical manual or corporate dashboard. Fast comprehension, visual hierarchy, high answer density, good taste.
+- Portrait US Letter, designed to print beautifully on a black-and-white printer. Dark charcoal/near-black, white, light and mid gray; no dependence on hue. Strong contrast.
+- **Activity-page reference (IMG_0297):** full-width dark charcoal masthead band with white uppercase kit identity; immediately beneath, left-aligned large bold `ACTIVITY COMPARISON` or activity section title and a compact right-aligned `RESEARCH / UNBUILT` status. Thin hairline beneath the section title. Two **equal** columns separated by a narrow gutter. Each column starts with a light-gray, softly rounded activity title block: bold numbered activity name on first line, concise time and soldering summary below in muted type. The body uses bold, small, uppercase subsection labels in a distinct dark tone, followed by **real bullets**, short lines and tight but readable line spacing. No text-wall paragraphs. Consistent left edges, consistent section gaps. Avoid large gratuitous blank areas; do not stretch content to fill height.
+- Activity sections use this stable order, unless content dictates a demonstrably better sequence: **RESULT, KIT PARTS, BRING, MAC / SOFTWARE, SOLDERING, START, SUCCESS, IF IT FAILS, TRY NEXT**. Each contains specific actionable information, not a generic placeholder. Separate what is supplied from what must be brought. Give software links, board/driver caveats, exact test and practical troubleshooting.
+- **Definitions at the bottom of each page**, not immediately beneath each activity and not inserted into the main text. Use a slim horizontal rule and a compact **TERMS ON THIS PAGE** strip with short definitions for jargon, manufacturer/product names and abbreviations used on that page. Two-column or three-column micro-glossary as fits; definitions readable at print size. Expand FM, OLED, USB, LoRa, etc. once in the page's footnotes, not repeatedly in prose. A page with two activities has one shared bottom footnote strip, keyed to the relevant activity where needed.
+- Every activity retains **half-page column width**, including an odd final activity. Never expand the last activity across the page; use the other column for a useful diagram, comparison, test checklist or related reference.
+- Lists of components, actions, supplies and failures are bulleted, not semicolon-separated. Number steps when order matters. No single prose line spanning the page. **Tables are explicitly exempt:** a full-width, multi-column comparison table is excellent.
+- Source links clickable; concise source credit. Do not use production jargon such as 'portrait' in reader-facing titles. No decorative image generation without an explicit user request. Source existing, licensed technical photographs and diagrams when possible, embed and verify them rather than merely linking.
 
-## Inventory and activity completeness gate
-**Never derive the activity list from a previous guide or a prior kit summary.** Independently inventory the official product listing and **every step** of the official Instructables guide. Enumerate all physical builds and all independently meaningful experiments, including software activities sharing the same board. Compare this candidate inventory against the product listing, guide steps, and any additional pertinent sources. Separate physical builds, experiments, optional extensions, and goodies. Do not silently merge two experiments merely because they use the same hardware. Conversely, do not inflate counts by treating every substep as an experiment. Record inclusion decisions and evidence.
+## Opening page: preserve the rich four-column table
+- The user preferred the **earlier v5** table over later shortened versions. Use a prominent full-width **four-column table** with header **ACTIVITY | RESULT / CONTEXT | SOLDERING | TIME**, a distinct solid dark charcoal header bar with white bold labels, alternating subtle gray and white row fills, clear row separators and no excessive vertical padding.
+- Result/context cells need **meaningful two-to-three-line explanations**, not slogans: what it produces, important hardware, what is distinctive, relevant prerequisite/dependency, and what can be tested. Soldering cells distinguish none, optional, likely, required; kind, difficulty, and amount where supportable. Time is a range with units. Keep column widths weighted toward Result/context.
+- All meaningful activities appear, including experiments sharing hardware. Build the table from the same source-derived activity manifest as the activity pages.
+- Beneath the table, make **two aligned columns** of compact **bulleted** content, with paired horizontal rows and thin rules. Suggested pairs: **IN THE BOX | NON-PROJECT GOODIES**, **STARTING ORDER | PRIMARY SOURCES**, optionally **CHECK BEFORE ASSEMBLY | RESEARCH LIMITATIONS**. Their headings align horizontally, not staggered arbitrarily. Bullets must be actual bullet items, not paragraphs separated by semicolons.
+- Maintain purposeful information density, not overlarge headings or huge empty zones. Prefer adding relevant information to expanding spacing.
 
-For 0066, the six-activity audit fixture is:
-1. FM receiver
-2. Heltec LoRa32 board + OLED programming
-3. Wi-Fi experiments
-4. Bluetooth experiments
-5. LoRa digital radio packets
-6. 915 MHz ground-plane antenna
+## Completeness and research
+- Do **not** infer activities from a previous guide or a template. Inventory the official HackerBoxes listing, **every step** of the official Instructables guide, and relevant supplemental sources. Make a manifest with IDs, names, type (build/experiment), source step(s), shared parts, prerequisites, requirements and uncertainty. Distinguish researched from physically attempted.
+- Count independently meaningful experiments separately even when hardware is shared. Do not inflate the count by counting trivial substeps. The six-activity regression fixture for HackerBox 0066 is: (1) FM receiver; (2) Heltec LoRa32 + OLED; (3) Wi-Fi; (4) Bluetooth; (5) LoRa digital packets; (6) 915 MHz ground-plane antenna. Do not merge Wi-Fi and Bluetooth.
+- Before generation, verify the **same set of activity IDs** appears in the overview and detailed pages. Compare with official source steps. Each activity includes outcome, included parts, extra required and optional supplies, software and Mac compatibility, soldering necessity/type/amount/difficulty, time, instructions, success test, failure diagnosis, extensions and links. Explicitly flag unknowns rather than fabricating facts.
+- A kit with more or fewer activities gets an appropriate number of pages; no arbitrary page cap. Preserve equal-width columns.
 
-**Regression check:** a future 0066 guide with five activities fails unless new authoritative evidence justifies explicitly consolidating or removing one. In particular, Wi-Fi and Bluetooth are distinct activities even though both use the Heltec board.
+## Quality control and persistence
+1. Research and establish the activity manifest; audit omissions and duplicated activities.
+2. Build the overview and all detailed pages from that manifest.
+3. Render **every** page. Inspect alignment, text size, hierarchy, column consistency, footnote placement, table richness, meaningful use of space, source links and actual illustration visibility.
+4. Adversarially assess as product designer, sophisticated reader/educator, and electronics specialist. Repair the top defects in the **actual file** and repeat. Do not stop at critique or narrate unfinished drafts.
+5. Deliver the finished PDF in the **first response** to a new number-only kit conversation, alongside the chat breakdown including per-activity soldering. Title convention: `HackerBox 0066 | Radio Star`.
 
-## Preflight before PDF generation
-1. Create an activity manifest with unique IDs, title, category, source step(s), prerequisites, and shared parts.
-2. Compare activity count and names with the independent source inventory. Resolve discrepancies *before* layout.
-3. Build the overview table from the manifest, then build the activity pages from the **same manifest** so counts cannot drift.
-4. Check each activity for required vs optional supplies, software links, Mac support, soldering type/amount/difficulty, time, procedure, success, failure, extensions, and definitions.
-5. Check that all manifest activities appear exactly once in the overview and once in the detailed sections. Assert equality of sets, not just counts.
-6. Verify links, inspect PDF renderings, and deliver the guide in the first numbered-kit response.
-
-The reference is a layout template, not a factual ceiling: new kits may require more activities and more pages.
-
-## Regression correction: table richness and graphic hierarchy (2026-12-14)
-A later 0066 guide was less successful than the user-approved v5 reference. **Do not replace rich, informative result/context cells with terse slogans** such as 'Standalone broadcast audio' or 'Program ESP32 display'. In the first-page table, explain each activity's tangible outcome, principal hardware, important prerequisite or constraint, soldering method/extent, and realistic estimated time. Prefer two or three compact lines per row where they add useful information. Keep the high-contrast dark heading bar and readable alternating row shading; preserve generous horizontal table proportions and avoid massive vertical padding. Below, use aligned, bulleted two-column groups rather than semicolon paragraphs. Footnotes defining terminology belong beneath each activity. Six activities for 0066, including Wi-Fi and Bluetooth separately. Treat the v5 PDF as the visual benchmark and the official guide as the inventory benchmark.
+## Design precedence
+When earlier generic guidance conflicts, this document wins for **visual layout**. In particular:
+- Bottom-of-page terminology strip **supersedes** the earlier 'definitions immediately below each activity' wording.
+- The illustrated gray-title-block activity design **supersedes** plain two-column text with unadorned headings.
+- The rich v5 four-column overview table **supersedes** later terse tables.
+- Bullets and aligned column pairs **supersede** semicolon-heavy paragraphs and staggered sections.
+- The official sources, not any reference PDF, govern the number and identity of activities.
