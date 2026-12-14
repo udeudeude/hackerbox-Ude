@@ -88,3 +88,6 @@ For all numbered-kit PDFs, **read and follow `COMPARATIVE-ATLAS-TEMPLATE.md` in 
 
 ## Approved reference (2026-12-14)
 The user explicitly approved the four-page `HackerBox_0066_Radio_Star_Field_Guide_Review.pdf`. It supersedes prior draft PDFs as the default Comparative Atlas visual reference. The detailed design instructions and approval record are in `COMPARATIVE-ATLAS-TEMPLATE.md`; follow them for every number-only first response. Keep content research independent of the visual template.
+
+## Mandatory terminology coverage (2026-12-14)
+The canonical reference PDF is now stored at repository root: `HackerBox_0066_Radio_Star_Field_Guide_Review.pdf`. Follow the **Comprehensive terminology footnotes** section of `COMPARATIVE-ATLAS-TEMPLATE.md` for every numbered-kit PDF. Audit every page for abbreviations, units, manufacturers, products, named software, specialized concepts and actions; provide concise explanations of what each means and why it matters, not merely acronym expansions. Place comprehensive, readable definitions in a page-bottom strip; add space/pages rather than silently dropping terms. This supersedes earlier vague 'brief definitions' guidance.
