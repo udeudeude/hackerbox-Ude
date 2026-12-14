@@ -1,6 +1,6 @@
 # Comparative Atlas | binding design specification
 
-This is the canonical **visual and information architecture** for numbered HackerBox field guides. The user-approved reference is the activity page shown in the 2026-12-14 conversation, `IMG_0297.jpeg`, from `HackerBox_0066_Radio_Star_Field_Guide 3.pdf`. Earlier Comparative Atlas v5 is the stronger **opening-page table** reference. Combine their strongest elements, rather than blindly copying any one generated PDF. These images and PDFs are references, **not** proof of hardware facts.
+This is the canonical **visual and information architecture** for numbered HackerBox field guides. **Approved final reference (2026-12-14):** `HackerBox_0066_Radio_Star_Field_Guide_Review.pdf` (four pages; explicitly approved by user). It supersedes the earlier candidate PDFs and screenshots as the default reference for **both** opening-page table and activity pages. Reproduce its visual hierarchy, proportions, grayscale treatment, footnote placement and information density for new numbered-kit guides, adapting content and page count to each kit. The approved file must be preserved as an actual binary reference when an upload route is available; a prose description alone is not equivalent. These images and PDFs are references, **not** proof of hardware facts.
 
 ## Design intent and non-negotiable appearance
 - Product designer + outstanding educator + domain expert, not generic technical manual or corporate dashboard. Fast comprehension, visual hierarchy, high answer density, good taste.
@@ -13,7 +13,7 @@ This is the canonical **visual and information architecture** for numbered Hacke
 - Source links clickable; concise source credit. Do not use production jargon such as 'portrait' in reader-facing titles. No decorative image generation without an explicit user request. Source existing, licensed technical photographs and diagrams when possible, embed and verify them rather than merely linking.
 
 ## Opening page: preserve the rich four-column table
-- The user preferred the **earlier v5** table over later shortened versions. Use a prominent full-width **four-column table** with header **ACTIVITY | RESULT / CONTEXT | SOLDERING | TIME**, a distinct solid dark charcoal header bar with white bold labels, alternating subtle gray and white row fills, clear row separators and no excessive vertical padding.
+- The user approved the **final four-page review edition**; use its substantive four-column table rather than the shortened versions. Use a prominent full-width **four-column table** with header **ACTIVITY | RESULT / CONTEXT | SOLDERING | TIME**, a distinct solid dark charcoal header bar with white bold labels, alternating subtle gray and white row fills, clear row separators and no excessive vertical padding.
 - Result/context cells need **meaningful two-to-three-line explanations**, not slogans: what it produces, important hardware, what is distinctive, relevant prerequisite/dependency, and what can be tested. Soldering cells distinguish none, optional, likely, required; kind, difficulty, and amount where supportable. Time is a range with units. Keep column widths weighted toward Result/context.
 - All meaningful activities appear, including experiments sharing hardware. Build the table from the same source-derived activity manifest as the activity pages.
 - Beneath the table, make **two aligned columns** of compact **bulleted** content, with paired horizontal rows and thin rules. Suggested pairs: **IN THE BOX | NON-PROJECT GOODIES**, **STARTING ORDER | PRIMARY SOURCES**, optionally **CHECK BEFORE ASSEMBLY | RESEARCH LIMITATIONS**. Their headings align horizontally, not staggered arbitrarily. Bullets must be actual bullet items, not paragraphs separated by semicolons.
@@ -39,3 +39,6 @@ When earlier generic guidance conflicts, this document wins for **visual layout*
 - The rich v5 four-column overview table **supersedes** later terse tables.
 - Bullets and aligned column pairs **supersede** semicolon-heavy paragraphs and staggered sections.
 - The official sources, not any reference PDF, govern the number and identity of activities.
+
+## Approval record
+On 2026-12-14, the user explicitly approved `HackerBox_0066_Radio_Star_Field_Guide_Review.pdf` and authorized replacing the previous template with it. This is the canonical visual benchmark; earlier v5/v6 and the uploaded Field Guide 2/3 are historical drafts. This approval does not imply the user has physically built any activities.
