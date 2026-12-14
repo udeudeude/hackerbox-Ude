@@ -100,3 +100,16 @@ For every new conversation whose first message consists solely of a HackerBox ki
 
 ## Fresh-generation test rule (2026-12-14)
 The user deliberately deleted the old `HackerBox_0066_Radio_Star_Field_Guide_Review.pdf` from the current GitHub branch. Do not link to it, retrieve it from Git history, or treat it as a deliverable in numbered-kit tests. Generate a new guide from current kit research and the HTML layout source, then render and deliver the new artifact. The deleted file may remain mentioned as historical design precedent, but it is not an available current guide.
+
+## GitHub-to-PDF environment bridge: mandatory recovery (2026-12-14)
+A numbered-kit test failed because the assistant claimed it could not retrieve `templates/comparative-atlas.html` into its PDF rendering environment. **GitHub connector access and the file-rendering container are separate environments. A network failure in the container does not mean the template is inaccessible.**
+
+**Required sequence:**
+1. Read `templates/comparative-atlas.html` using the connected GitHub `fetch_file` action (or `fetch` on the repository contents URL). This returns the entire UTF-8 HTML source as text. Do not rely on direct internet access from the container.
+2. Transfer that exact returned text into the local working directory, for example by writing it to `/mnt/data/comparative-atlas.html` using the available container/file-writing tool. Preserve CSS, classes, and page structure. If a tool boundary prevents direct transfer, retrieve in chunks and write the exact text; never silently replace it with an improvised layout.
+3. Populate the locally available HTML with the complete, newly researched activity manifest. Retain actual `ul/li`, `ol/li`, title panels, and bottom-of-page glossary grid. Do not use comma-separated pseudo-lists.
+4. Convert local HTML to PDF with the installed HTML-to-PDF script / browser renderer, render every PDF page to PNG, visually inspect, revise, and attach the newly created PDF.
+5. If the GitHub connector cannot read the file, the assistant may use a verified current copy from conversation/Project files. If neither exists, recreate the canonical HTML *as a real local file* using the exact documented CSS specification and verify the rendering. A retrieval failure alone is **not** permission to stop after writing a text summary.
+6. Before saying the template cannot be used, attempt at least the GitHub connector path and the local file-writing path. State a specific blocker only after those attempts genuinely fail.
+
+**Anti-regression:** Do not conflate 'cannot fetch from the container over HTTPS' with 'cannot obtain HTML source'. Do not substitute the deleted old PDF. The required deliverable is a new, properly rendered field guide.
